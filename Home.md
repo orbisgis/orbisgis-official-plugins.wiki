@@ -2,7 +2,7 @@ Welcome to the OrbisGIS plugins wiki!
 
 ## For users
 
-The plugins user documentations are only presented in each plugin folder through the README.md file.
+The plugin's user documentations are only presented in each plugin folder through the README.md file.
 
 You can access documentation for the following plugins:
 * [ChartView](https://github.com/orbisgis/orbisgis-official-plugins/tree/master/chartView)
@@ -11,6 +11,8 @@ You can access documentation for the following plugins:
 * [Map Composer](https://github.com/orbisgis/orbisgis-official-plugins/tree/master/mapComposer)
 * [JVM memory](https://github.com/orbisgis/orbisgis-official-plugins/tree/master/memory)
 * [R Console](https://github.com/orbisgis/orbisgis-official-plugins/tree/master/r-console)
+
+To see how to install a plugin in OrbisGIS, please consult [this page](https://github.com/orbisgis/orbisgis-official-plugins/).
 
 ## For developpers
 
