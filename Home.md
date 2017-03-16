@@ -2,7 +2,7 @@ Welcome to the OrbisGIS plugins wiki!
 
 ## For users
 
-Right now, the documentations are only presented in each plugin folder through the README.md file.
+The plugins user documentations are only presented in each plugin folder through the README.md file.
 
 You can access documentation for the following plugins:
 * [ChartView](https://github.com/orbisgis/orbisgis-official-plugins/tree/master/chartView)
